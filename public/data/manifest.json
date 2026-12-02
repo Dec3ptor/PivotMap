@@ -8,17 +8,17 @@
       "count": 30347,
       "downloaded": 36455,
       "hash": "9ffd2484ab57",
-      "fetchedAt": "2026-12-01T07:03:48.065Z",
+      "fetchedAt": "2026-12-02T13:59:19.576Z",
       "source": "https://services2.arcgis.com/J8errK5dyxu7Xjf7/arcgis/rest/services/Resource_Consents_/FeatureServer/0"
     },
     {
       "id": "WRC",
       "name": "Waikato Regional Council",
       "file": "wrc.json",
-      "count": 20012,
-      "downloaded": 24799,
-      "hash": "32d01045ff8d",
-      "fetchedAt": "2026-12-01T07:03:55.422Z",
+      "count": 20013,
+      "downloaded": 24786,
+      "hash": "08f70f48cb8f",
+      "fetchedAt": "2026-12-02T13:59:27.421Z",
       "source": "https://services.arcgis.com/2bzQ0Ix3iO7MItUa/arcgis/rest/services/WDP_AUTH_ACTIVE_RESOURCE_CONSENTS_EXT/FeatureServer/0"
     },
     {
@@ -26,19 +26,19 @@
       "name": "Bay of Plenty Regional Council",
       "file": "boprc.json",
       "count": 16996,
-      "downloaded": 29935,
-      "hash": "97e66b042fff",
-      "fetchedAt": "2026-12-01T07:04:14.471Z",
+      "downloaded": 29936,
+      "hash": "1c5a765c6d10",
+      "fetchedAt": "2026-12-02T13:59:49.020Z",
       "source": "https://gis.boprc.govt.nz/server2/rest/services/BayOfPlentyMaps/ConsentsandCompliance/MapServer/45"
     },
     {
       "id": "GDC",
       "name": "Gisborne District Council",
       "file": "gdc.json",
-      "count": 17180,
-      "downloaded": 23304,
-      "hash": "8579db7af8df",
-      "fetchedAt": "2026-12-01T07:04:24.432Z",
+      "count": 17178,
+      "downloaded": 23306,
+      "hash": "b72183cdcb3d",
+      "fetchedAt": "2026-12-02T14:00:04.123Z",
       "source": "https://maps.gdc.govt.nz/hosting/rest/services/Property/resource_consents_ext/MapServer/0"
     },
     {
@@ -48,7 +48,7 @@
       "count": 15406,
       "downloaded": 33988,
       "hash": "fdfa4245d142",
-      "fetchedAt": "2026-12-01T07:05:18.826Z",
+      "fetchedAt": "2026-12-02T14:00:56.934Z",
       "source": "https://gis.hbrc.govt.nz/server/rest/services/ExternalServices/Regulatory/MapServer/1",
       "copy": "https://hub.arcgis.com/api/v3/datasets/92e050ec6c85469293f84c8b94a807bd_1/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1",
       "sourceDate": "2026-10-27T01:50:33.000Z"
@@ -59,18 +59,18 @@
       "file": "trc.json",
       "count": 4204,
       "downloaded": 5158,
-      "hash": "65caf1850899",
-      "fetchedAt": "2026-12-01T07:05:20.570Z",
+      "hash": "8dac25c7c3cb",
+      "fetchedAt": "2026-12-02T14:00:58.652Z",
       "source": "https://services.arcgis.com/MMPHUPU6MnEt0lEK/arcgis/rest/services/Ressource_Consents/FeatureServer/7"
     },
     {
       "id": "HRC",
       "name": "Horizons Regional Council",
       "file": "hrc.json",
-      "count": 5034,
+      "count": 5032,
       "downloaded": 10705,
-      "hash": "bf7f0a572b51",
-      "fetchedAt": "2026-12-01T07:05:24.227Z",
+      "hash": "911f59107f32",
+      "fetchedAt": "2026-12-02T14:01:02.333Z",
       "source": "https://services1.arcgis.com/VuN78wcRdq1Oj69W/ArcGIS/rest/services/OpenData_RegulatoryActivity/FeatureServer/3"
     },
     {
@@ -87,10 +87,10 @@
       "id": "MDC",
       "name": "Marlborough District Council",
       "file": "mdc.json",
-      "count": 45577,
-      "downloaded": 73730,
-      "hash": "bef11c74170c",
-      "fetchedAt": "2026-12-01T07:15:59.840Z",
+      "count": 45541,
+      "downloaded": 73742,
+      "hash": "3ee9571bdd7a",
+      "fetchedAt": "2026-12-02T14:11:09.019Z",
       "source": "https://gis.marlborough.govt.nz/server/rest/services/OpenData/OpenData3/MapServer/5"
     },
     {
@@ -99,38 +99,38 @@
       "file": "wcrc.json",
       "count": 14194,
       "downloaded": 27207,
-      "hash": "8d5f38bf1fcf",
-      "fetchedAt": "2026-12-01T07:16:55.184Z",
+      "hash": "efc1ad7d2f56",
+      "fetchedAt": "2026-12-02T14:12:03.676Z",
       "source": "https://utility.arcgis.com/usrsvcs/servers/39c782f2da1442bda74406e716a5aa37/rest/services/Hosted/IRIS_Consents_and_Applications_External_Layer/FeatureServer/1"
     },
     {
       "id": "ECAN",
       "name": "Environment Canterbury",
       "file": "ecan.json",
-      "count": 55461,
-      "downloaded": 117380,
-      "hash": "e03b295f4eb7",
-      "fetchedAt": "2026-12-01T07:19:56.363Z",
+      "count": 55486,
+      "downloaded": 117415,
+      "hash": "a33241f49a87",
+      "fetchedAt": "2026-12-02T14:15:11.101Z",
       "source": "https://gis.ecan.govt.nz/arcgis/rest/services/Public/Resource_Consents/MapServer/45"
     },
     {
       "id": "ORC",
       "name": "Otago Regional Council",
       "file": "orc.json",
-      "count": 12940,
-      "downloaded": 25111,
-      "hash": "9e69c9980410",
-      "fetchedAt": "2026-12-01T07:20:07.585Z",
+      "count": 12935,
+      "downloaded": 25113,
+      "hash": "563282321247",
+      "fetchedAt": "2026-12-02T14:15:22.677Z",
       "source": "https://maps.orc.govt.nz/arcgis/rest/services/ORCResourceConsents/MapServer/28"
     },
     {
       "id": "ES",
       "name": "Environment Southland",
       "file": "es.json",
-      "count": 5547,
-      "downloaded": 7811,
-      "hash": "a9017aa49643",
-      "fetchedAt": "2026-12-01T07:20:12.805Z",
+      "count": 5546,
+      "downloaded": 7810,
+      "hash": "d3ff09b513ea",
+      "fetchedAt": "2026-12-02T14:15:28.512Z",
       "source": "https://maps.es.govt.nz/server/rest/services/Public/Consents/MapServer/2"
     }
   ]
