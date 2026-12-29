@@ -8,7 +8,7 @@
       "count": 30347,
       "downloaded": 36455,
       "hash": "9ffd2484ab57",
-      "fetchedAt": "2026-12-27T20:47:59.792Z",
+      "fetchedAt": "2026-12-29T00:40:52.562Z",
       "source": "https://services2.arcgis.com/J8errK5dyxu7Xjf7/arcgis/rest/services/Resource_Consents_/FeatureServer/0"
     },
     {
@@ -18,7 +18,7 @@
       "count": 20103,
       "downloaded": 24906,
       "hash": "fb7637246d64",
-      "fetchedAt": "2026-12-27T20:48:07.841Z",
+      "fetchedAt": "2026-12-29T00:41:01.051Z",
       "source": "https://services.arcgis.com/2bzQ0Ix3iO7MItUa/arcgis/rest/services/WDP_AUTH_ACTIVE_RESOURCE_CONSENTS_EXT/FeatureServer/0"
     },
     {
@@ -27,8 +27,8 @@
       "file": "boprc.json",
       "count": 17001,
       "downloaded": 29978,
-      "hash": "b41d0de20154",
-      "fetchedAt": "2026-12-27T20:48:29.944Z",
+      "hash": "511ac681aeaf",
+      "fetchedAt": "2026-12-29T00:41:22.665Z",
       "source": "https://gis.boprc.govt.nz/server2/rest/services/BayOfPlentyMaps/ConsentsandCompliance/MapServer/45"
     },
     {
@@ -38,7 +38,7 @@
       "count": 17176,
       "downloaded": 23331,
       "hash": "04730d9ce4b6",
-      "fetchedAt": "2026-12-27T20:48:39.987Z",
+      "fetchedAt": "2026-12-29T00:41:32.861Z",
       "source": "https://maps.gdc.govt.nz/hosting/rest/services/Property/resource_consents_ext/MapServer/0"
     },
     {
@@ -48,7 +48,7 @@
       "count": 15459,
       "downloaded": 34090,
       "hash": "85118e18fea1",
-      "fetchedAt": "2026-12-27T20:49:32.242Z",
+      "fetchedAt": "2026-12-29T00:42:26.477Z",
       "source": "https://gis.hbrc.govt.nz/server/rest/services/ExternalServices/Regulatory/MapServer/1",
       "copy": "https://hub.arcgis.com/api/v3/datasets/92e050ec6c85469293f84c8b94a807bd_1/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1",
       "sourceDate": "2026-12-09T01:31:17.000Z"
@@ -59,8 +59,8 @@
       "file": "trc.json",
       "count": 4214,
       "downloaded": 5175,
-      "hash": "ceedb2f1d528",
-      "fetchedAt": "2026-12-27T20:49:33.998Z",
+      "hash": "8b3f9d44c59e",
+      "fetchedAt": "2026-12-29T00:42:28.439Z",
       "source": "https://services.arcgis.com/MMPHUPU6MnEt0lEK/arcgis/rest/services/Ressource_Consents/FeatureServer/7"
     },
     {
@@ -70,7 +70,7 @@
       "count": 5023,
       "downloaded": 10713,
       "hash": "4809c636c6d8",
-      "fetchedAt": "2026-12-27T20:49:36.710Z",
+      "fetchedAt": "2026-12-29T00:42:31.307Z",
       "source": "https://services1.arcgis.com/VuN78wcRdq1Oj69W/ArcGIS/rest/services/OpenData_RegulatoryActivity/FeatureServer/3"
     },
     {
@@ -80,7 +80,7 @@
       "count": 11256,
       "downloaded": 26980,
       "hash": "1ddcbade37df",
-      "fetchedAt": "2026-12-27T20:59:55.585Z",
+      "fetchedAt": "2026-12-29T00:52:04.761Z",
       "source": "https://mapping.gw.govt.nz/arcgis/rest/services/GW/Resource_Consents_P/MapServer/0"
     },
     {
@@ -90,17 +90,17 @@
       "count": 45599,
       "downloaded": 73823,
       "hash": "cf0b43041bcf",
-      "fetchedAt": "2026-12-27T21:01:18.985Z",
+      "fetchedAt": "2026-12-29T00:53:28.907Z",
       "source": "https://gis.marlborough.govt.nz/server/rest/services/OpenData/OpenData3/MapServer/5"
     },
     {
       "id": "WCRC",
       "name": "West Coast Regional Council",
       "file": "wcrc.json",
-      "count": 14183,
+      "count": 14182,
       "downloaded": 27217,
-      "hash": "8b3cf33f84f8",
-      "fetchedAt": "2026-12-27T21:02:10.973Z",
+      "hash": "e7e6bd3afbee",
+      "fetchedAt": "2026-12-29T00:54:21.840Z",
       "source": "https://utility.arcgis.com/usrsvcs/servers/39c782f2da1442bda74406e716a5aa37/rest/services/Hosted/IRIS_Consents_and_Applications_External_Layer/FeatureServer/1"
     },
     {
@@ -110,7 +110,7 @@
       "count": 55522,
       "downloaded": 117598,
       "hash": "c4ce13253162",
-      "fetchedAt": "2026-12-27T21:05:11.819Z",
+      "fetchedAt": "2026-12-29T00:57:27.364Z",
       "source": "https://gis.ecan.govt.nz/arcgis/rest/services/Public/Resource_Consents/MapServer/45"
     },
     {
@@ -120,7 +120,7 @@
       "count": 12980,
       "downloaded": 25161,
       "hash": "35c29eec8e8c",
-      "fetchedAt": "2026-12-27T21:05:33.201Z",
+      "fetchedAt": "2026-12-29T00:57:48.760Z",
       "source": "https://maps.orc.govt.nz/arcgis/rest/services/ORCResourceConsents/MapServer/28"
     },
     {
@@ -129,8 +129,8 @@
       "file": "es.json",
       "count": 5555,
       "downloaded": 7836,
-      "hash": "81813ef820b2",
-      "fetchedAt": "2026-12-27T21:05:38.712Z",
+      "hash": "68e443652f16",
+      "fetchedAt": "2026-12-29T00:57:54.639Z",
       "source": "https://maps.es.govt.nz/server/rest/services/Public/Consents/MapServer/2"
     }
   ]
